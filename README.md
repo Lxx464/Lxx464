@@ -7,5 +7,5 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg">
-  <img src="assets/projects-light.svg" width="100%" alt="Selected work: Celex Capital, TaskGarden, taskgarden-sync, Online Shop, clanwar-helper, GeoGuessr Trainer">
+  <img src="assets/projects-light.svg" width="100%" alt="Selected work: Celex Capital: Open-source portfolio tracker, live at celexstrategy.com; Celex Drop: Self-hosted file sharing with client-side encryption; TaskGarden: Task manager with cross-device sync; taskgarden-sync: Open-source sync and push backend for TaskGarden; Online Shop: Storefront with Stripe checkout, in production; GeoGuessr Trainer: Study site for GeoGuessr clues, flags and road signs">
 </picture>
